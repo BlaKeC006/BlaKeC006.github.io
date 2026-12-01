@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+
+   <head>
+      <title>BlaKeC006.github.io</title>
+      <meta name="author" content="Blake C Jones">
+      <meta name="description" content="My Personal Website! Enjoy!">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   </head>
+
+   <body style="background-image:url(images/bg.jpg); max-width: 1000px; margin: 0 auto; width: 100%; ">
+
+      <header style="
+      width: 100%;
+      aspect-ratio: 8 / 1;
+      background-image: url('images/banner.png');
+      background-repeat: no-repeat;
+      background-size: contain;
+      background-position: center;
+      position: relative;">
+      </header>
+
+      <div>
+      <nav>
+         <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Me (currently under construction)</a></li>
+            <li><a href="resume.html">Resume (currently under construction)</a></li>
+            <li><a href="mini.html">The Mini (currently under construction)</a></li>
+         </ul>
+      </nav>
+      </div>
+
+         <main>
+            <label for="cars">Other Mini Pages</label>
+            <select name="mini" id="mini">
+               <option value="selector">What Mini is For Me?</option>
+               <option value="ownership">Mini Ownership Tips & Tricks</option>
+               <option value="history">Abridged History of the Mini</option>
+               <option value="prince">Prince Motor & Its Flaws</option>
+            </select>
+            <button onclick="goToMiniPage()">Go</button>
+            <br>
+            <p>This page is currently under construction. In the future, this page will contain tips and tricks for fellow Mini owners!</p>
+         </main>
+
+        <footer>
+            <br>
+            <p>Thanks for visiting my site, I hope you enjoy it!</p>
+            <p style="color: black;"><b>Have a nice day!</b></p>
+            <a href="#Top">
+            <img src="images/top.png" alt="Go to the top" style="border:0px">
+            </a>
+            <p>Blake C Jones | <a href="mailto:blake.c.jones06@gmail.com">blake.c.jones06@gmail.com</a> | <a href="https://github.com/BlaKeC006/BlaKeC006.github.io" target="_blank">GitHub Repository for this site</a> | <a href="tel:19412741175">(941) 274-1175</a> </p>
+        </footer>
+      <script>
+         function goToMiniPage() {
+            const selectedPage = document.getElementById("mini").value;
+            window.location.href = selectedPage + ".html";
+         }
+      </script>
+   </body>
+</html>
