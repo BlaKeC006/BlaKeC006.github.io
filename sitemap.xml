@@ -2,6 +2,8 @@
 
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
+<--Total Number of URLs: 12-->
+
     <url>
         <loc>https://BlaKeC006.github.io/</loc>
     </url>
@@ -38,4 +40,11 @@
         <loc>https://BlaKeC006.github.io/history.html</loc>
     </url>
 
+    <url>
+        <loc>https://BlaKeC006.github.io/computers.html</loc>
+    </url>
+
+    <url>
+        <loc>https://BlaKeC006.github.io/audiovisual.html</loc>
+    </url>
 </urlset>
